@@ -4,7 +4,9 @@ A mobile app for planning meals with people nearby: find a restaurant on the map
 
 Built with React Native and Expo by a team of two as our Diploma in Information Technology final project (January to March 2025).
 
-<!-- DEMO VIDEO: edit this file on GitHub and drag mealmate-demo-short.mp4 onto this line -->
+![Mealmate demo: finding a restaurant, creating a meal plan, chatting and inviting another user](docs/demo.gif)
+
+[Watch the full-quality video](docs/demo.mp4)
 
 ## Features
 
